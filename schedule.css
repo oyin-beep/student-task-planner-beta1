@@ -174,19 +174,16 @@ header nav a:hover {
     cursor: pointer;
 }
 
-.bar::-webkit-color-swatch-wrapper {
-    padding: 0;
-}
 
-.bar::-webkit-color-swatch {
-    border: 0;
-    border-radius: 3px;
-}
+.swatch.c-yellow{ background: #f9ea7c; }
+.swatch.c-red{ background: #ef7070; }
+.swatch.c-purple { background: #cf9bf7; }
+.swatch.c-mint   { background: #aaf5e1; }
+.swatch.c-blue   { background: #9ec9ff; }
+.swatch.c-green  { background: #b8e986; }
+.swatch.c-orange { background: #ffb870; }
 
-.bar::-moz-color-swatch {
-    border: 0;
-    border-radius: 3px;
-}
+
 
 .subj-name {
     flex: 1;
