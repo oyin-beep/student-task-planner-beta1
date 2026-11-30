@@ -42,7 +42,7 @@
 | Feature | Description |
 |---|---|
 | **Key Interactive Feature 1: Search and Student Information Forms** | **Main Page (`student-planner.html`):** A search bar allows users to search for planner information or specific items. **User Information Page (`student-info.html`):** Forms allow students to enter and update details such as their name, TTU email, and other student information. |
-| **Key Interactive Feature 2: Schedule Management** | **Schedule Page (`schedule.html`):** Clicking "Add Schedule" opens a pop-up where users can select a date, time, and subject. Clicking "Add Subject" allows users to enter and add a new subject. Clicking the color bar in front of each subject changes its color. Clicking "Click here to add" allows users to add to-do tasks for each subject. |
+| **Key Interactive Feature 2: Schedule Management** | **Schedule Page (`schedule.html`):** Select a color, click each desired time slot on the timetable, and enter the name of the class to create your schedule. Clicking "Add Subject" allows users to enter and add a new subject. Click a color from the palette above the timetable, then click a color bar to change its color. Clicking "Click here to add" allows users to add to-do tasks for each subject. |
 | **Key Interactive Feature 3: Event Browsing** | **Events Page (`events.html`):** Scrollable sections allow users to browse events from the most recent to those further in the future, helping students discover upcoming activities and plan accordingly. |
 | **Key Interactive Feature 4: Groups and Organizations** | **Groups Page (`groups.html`):** Study group and organization categories display different options for students, allowing them to explore groups and find opportunities to connect with others. |
 | **Key Interactive Feature 5: Interactive Campus Map** | **Maps Page (`maps.html`):** An embedded Google Map allows users to drag, move, and zoom in or out to explore the Texas Tech campus and locate important destinations using map pins. |
@@ -66,9 +66,8 @@ Each team member will include an HTML comment at the top of their assigned HTML 
 | `student-info.html` | User information and profile page (Page 4). |
 | `groups.html` | Groups and connections page (Page 5). |
 | `schedule.html` | Weekly class schedule and schedule management (Page 6). |
-| `schedule.html` | Weekly class schedule and schedule management (Page 7). |
-| `connections.html` | Sporting connections, Major connections, and clubs and groups connections (Page 8). |
-| `maps.html` | Embedded campus map and location pins (Page 9). |
+| `connections.html` | Sporting connections, Major connections, and clubs and groups connections (Page 7). |
+| `maps.html` | Embedded campus map and location pins (Page 8). |
 | `css/styles.css` | All website styling, including layouts, colors, typography, Flexbox, Grid, and responsive design. This must be an external stylesheet. |
 | `images/` | Folder containing all image, logo, and icon assets used throughout the project. |
 | `README.md` | Project documentation, proposal, file structure, technologies, and individual team contributions. |
