@@ -158,10 +158,15 @@ header nav a:hover {
     background-color: white;
     border: 1px solid #333;
     min-width: 0;
+    height: 400px;
+    overflow-y: auto;
 }
 
 /* CATEGORY TITLE */
 .event-category > h2 {
+    position: sticky;
+    top: 0;
+    z-index: 1;
     background-color: #ed0800;
     color: white;
     text-align: center;
