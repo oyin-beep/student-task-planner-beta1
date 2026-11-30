@@ -1,0 +1,295 @@
+
+/* General */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    font-family: Arial, "Noto Sans KR", sans-serif;
+    color: #111;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    background: none;
+    border: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: #d93021;
+    min-height: 135px;
+    position: relative;
+    padding: 10px 15px;
+}
+
+header img {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+header h1 {
+    color: #fff;
+    text-align: center;
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin: 0 0 30px 0;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0 15px 0;
+}
+
+header nav a {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Layout */
+.layout {
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    padding-bottom: 40px;
+}
+
+.left {
+    padding: 40px 18px 0 40px;
+    border-right: 2px dashed #333;
+    margin-top: 30px;
+    min-height: 70vh;
+}
+
+.right {
+    padding: 30px 28px 0 28px;
+}
+
+.link {
+    text-decoration: underline;
+    font-size: 18px;
+}
+
+.term {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.hint {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Timetable */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.tt {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.tt th {
+    background: #eaaaa5;
+    padding: 8px 2px;
+    font-size: 18px;
+    border: 1px solid #dcdcdc;
+}
+
+.tt td {
+    height: 52px;
+    border: 1px solid #dcdcdc;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tt td:hover {
+    background: #fff6f5;
+}
+
+.tt .time {
+    width: 70px;
+    background: #eaaaa5;
+    font-weight: normal;
+    cursor: default;
+}
+
+.tt td.filled {
+    background: #f9ea7c;
+}
+
+/* To-do list */
+.todo-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 14px;
+}
+
+.todo-head h3 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.subj {
+    background: #ececec;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.subj-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 56px;
+    padding-right: 14px;
+}
+
+.bar {
+    display: block;
+    flex: 0 0 14px;
+    width: 14px;
+    height: 48px;
+    border-radius: 3px;
+    margin-left: 4px;
+    cursor: pointer;
+}
+
+.bar::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+.bar::-webkit-color-swatch {
+    border: 0;
+    border-radius: 3px;
+}
+
+.bar::-moz-color-swatch {
+    border: 0;
+    border-radius: 3px;
+}
+
+.subj-name {
+    flex: 1;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.arrow {
+    color: #777;
+    font-size: 22px;
+}
+
+.items {
+    list-style: none;
+    margin: 0;
+    padding: 2px 18px 8px 28px;
+}
+
+.items li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    font-size: 18px;
+}
+
+.items li span {
+    flex: 1;
+}
+
+.items li button {
+    color: #888;
+}
+
+.add-item {
+    padding: 0 0 14px 28px;
+    font-size: 18px;
+}
+
+/* Due soon */
+.due {
+    border-top: 2px dashed #333;
+    margin-top: 46px;
+    padding-top: 26px;
+}
+
+.due h4 {
+    margin: 0 0 10px 0;
+    font-size: 30px;
+}
+
+.warn {
+    color: #f1b52b;
+}
+
+.due-item {
+    padding: 8px 0;
+    font-size: 19px;
+}
+
+.palette {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.swatch {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+}
+
+.swatch.selected {
+    border: 3px solid #111;
+}
+
+#customColor {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+
+/* Small screens */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .left {
+        border-right: 0;
+        padding: 24px 14px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+}
